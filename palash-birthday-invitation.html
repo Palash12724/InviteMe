@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>জন্মদিনের দাওয়াত</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+:root{--gold:#e8c477;--gold2:#fff0bf;--bg:#090909;--panel:#151515;--muted:#c8c0ae}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3b2c13 0,#17130c 28%,#090909 68%);color:#fff8e8;font-family:'Hind Siliguri',system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:850px;margin:auto;padding:24px 14px 50px}.invite{position:relative;overflow:hidden;text-align:center;padding:38px 20px 30px;border:1px solid #d7b76a;border-radius:24px;background:linear-gradient(155deg,#17140e,#090909 55%,#211a0c);box-shadow:0 18px 65px #000b,inset 0 0 35px #d6ad4a0d}
+.invite:before,.invite:after{content:"✦";position:absolute;color:#dcb96788;font-size:90px}.invite:before{top:-22px;left:12px}.invite:after{bottom:-32px;right:15px}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:13px}.ornament{color:var(--gold);font-size:23px;margin:8px}.title{font-family:Georgia,serif;color:var(--gold2);font-size:clamp(40px,10vw,72px);line-height:1.03;margin:12px 0;text-shadow:0 0 22px #e8c47735}.sub{color:#e9dfca;font-size:17px;line-height:1.8}
+.photo{display:block;width:148px;height:148px;border-radius:50%;object-fit:cover;margin:22px auto 12px;border:3px solid var(--gold);padding:5px;background:#17130b;box-shadow:0 0 0 7px #e8c47718,0 0 35px #e8c47722}
+.person{font-size:clamp(30px,7vw,45px);color:var(--gold2);margin:4px 0}.age{color:var(--gold);font-weight:600}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:580px;margin:25px auto}.detail,.venue{border:1px solid #b9954d66;border-radius:15px;padding:14px;background:#ffffff08}.detail b,.venue b{display:block;color:var(--gold);margin-bottom:4px}
+.count-label{color:var(--gold);margin-top:22px}.countdown{display:flex;justify-content:center;gap:9px;margin:12px 0 25px}.unit{width:70px;padding:10px 5px;border:1px solid #b9954d66;border-radius:12px;background:#0a0907}.unit strong{display:block;font-size:25px;color:var(--gold2)}.unit span{font-size:12px;color:var(--muted)}
+.venue{max-width:580px;margin:0 auto;color:#eee5d3}.venue p{margin:5px 0 12px}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:11px 20px;background:linear-gradient(120deg,#f4d995,#b58a3d);color:#171109;font:600 15px inherit;text-decoration:none;cursor:pointer}.btn.outline{background:transparent;color:var(--gold2)}.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 0}
+.editor{margin-top:22px;padding:20px;border:1px solid #9d7b3d66;border-radius:18px;background:#12110e}.editor h2{color:var(--gold);margin:0 0 14px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;color:#d8c9a6;font-size:14px;margin-bottom:5px}.field input{width:100%;padding:11px;border-radius:9px;border:1px solid #80683c;background:#080808;color:#fff;font:inherit}.full{grid-column:1/-1}.note,footer{color:#bcb3a0;font-size:13px;text-align:center;margin-top:12px}
+@media(max-width:520px){.details,.fields{grid-template-columns:1fr}.full{grid-column:auto}.invite{padding:32px 14px}.unit{width:61px}.countdown{gap:6px}}
+@media print{body{background:#fff}.invite{box-shadow:none;print-color-adjust:exact}.editor,.actions,footer{display:none}}
+</style></head>
+<body><main class="wrap">
+<section class="invite">
+<div class="eyebrow">✧ সাদর আমন্ত্রণ ✧</div><div class="ornament">❖</div>
+<h1 class="title">শুভ<br>জন্মদিন</h1>
+<p class="sub">আনন্দের এই বিশেষ দিনে<br>আপনাকে জানাই আন্তরিক আমন্ত্রণ।</p>
+<img id="photo" class="photo" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500" alt="জন্মদিনের ছবি">
+<div id="age" class="age">জন্মদিন উদযাপন</div><h2 id="person" class="person">Palash</h2>
+<p class="sub">আপনার উপস্থিতি আমাদের আনন্দকে করবে আরও সুন্দর ও স্মরণীয়।</p>
+<div class="details">
+<div class="detail"><b>❖ তারিখ</b><span id="dateText">২ ডিসেম্বর ২০২৭</span></div>
+<div class="detail"><b>❖ সময়</b><span id="timeText">সময় নির্ধারণ করুন</span></div>
+</div>
+<div class="count-label">অনুষ্ঠান শুরু হতে বাকি</div>
+<div class="countdown"><div class="unit"><strong id="days">০০</strong><span>দিন</span></div><div class="unit"><strong id="hours">০০</strong><span>ঘণ্টা</span></div><div class="unit"><strong id="mins">০০</strong><span>মিনিট</span></div><div class="unit"><strong id="secs">০০</strong><span>সেকেন্ড</span></div></div>
+<div class="venue"><b>⌖ অনুষ্ঠানস্থল</b><p id="place">অনুষ্ঠানের ঠিকানা এখানে</p><a id="mapLink" class="btn outline" href="https://maps.google.com" target="_blank" rel="noopener">ম্যাপে লোকেশন দেখুন</a></div>
+<div class="actions"><button class="btn" onclick="shareInvite()">হোয়াটসঅ্যাপে আমন্ত্রণ পাঠান</button><button class="btn outline" onclick="window.print()">কার্ড প্রিন্ট / PDF</button></div>
+<div class="ornament">✧ ❖ ✧</div>
+</section>
+<section class="editor"><h2>আমন্ত্রণপত্র সাজিয়ে নিন</h2>
+<div class="fields">
+<div class="field"><label>জন্মদিনের ব্যক্তির নাম</label><input id="inName" value="Palash"></div>
+<div class="field"><label>কত বছর পূর্ণ হচ্ছে</label><input id="inAge" placeholder="যেমন: ১৮"></div>
+<div class="field"><label>জন্মদিনের তারিখ ও সময়</label><input id="inDate" type="datetime-local" value="2027-12-02T00:00"></div>
+<div class="field"><label>কার্ডে দেখানোর সময়</label><input id="inTime" placeholder="যেমন: সন্ধ্যা ৭টা"></div>
+<div class="field full"><label>অনুষ্ঠানের ঠিকানা</label><input id="inPlace" placeholder="বাড়ি / কমিউনিটি সেন্টার, এলাকা"></div>
+<div class="field full"><label>Google Maps লিংক</label><input id="inMap" placeholder="https://maps.google.com/..."></div>
+<div class="field full"><label>ছবির সরাসরি URL (ঐচ্ছিক)</label><input id="inPhoto" placeholder="https://..."></div>
+</div><div class="actions"><button class="btn" onclick="applyDetails()">কার্ড আপডেট করুন</button></div>
+<p class="note">তথ্য লিখে আপডেট চাপুন। এরপর WhatsApp-এ আমন্ত্রণ শেয়ার করুন।</p></section>
+<footer>আপনার বিশেষ দিনের জন্য ভালোবাসা ও শুভকামনা ✦</footer>
+</main>
+<script>
+let targetDate=new Date('2027-12-02T00:00:00');
+function applyDetails(){
+ const val=id=>document.getElementById(id).value.trim();
+ document.getElementById('person').textContent=val('inName')||'আপনার নাম';
+ document.getElementById('age').textContent=val('inAge')?val('inAge')+' বছর পূর্ণ হচ্ছে':'জন্মদিন উদযাপন';
+ document.getElementById('timeText').textContent=val('inTime')||'সময় নির্ধারণ করুন';
+ document.getElementById('place').textContent=val('inPlace')||'অনুষ্ঠানের ঠিকানা এখানে';
+ if(val('inDate')){targetDate=new Date(val('inDate'));document.getElementById('dateText').textContent=targetDate.toLocaleDateString('bn-BD',{year:'numeric',month:'long',day:'numeric'});tick();}
+ if(val('inMap'))document.getElementById('mapLink').href=val('inMap');
+ if(val('inPhoto'))document.getElementById('photo').src=val('inPhoto');
+}
+function bn(n){return String(n).padStart(2,'0').replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);}
+function tick(){if(!targetDate||isNaN(targetDate))return;let d=Math.max(0,targetDate-new Date());let a=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=bn(a[i]));}
+document.getElementById('inDate').value='2027-12-02T00:00';
+tick();
+setInterval(tick,1000);
+function shareInvite(){let msg=`🎂 শুভ জন্মদিনের আমন্ত্রণ 🎉\n\n${document.getElementById('person').textContent}-এর জন্মদিন উদযাপনে আপনাকে সাদর আমন্ত্রণ।\n📅 ${document.getElementById('dateText').textContent}\n🕒 ${document.getElementById('timeText').textContent}\n📍 ${document.getElementById('place').textContent}\n\nআপনার উপস্থিতি আমাদের আনন্দকে পূর্ণ করবে।`;window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');}
+</script></body></html>
