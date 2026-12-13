@@ -1,2 +1,0 @@
-# InviteMe
-Welcome to IM
